@@ -1,6 +1,5 @@
 # LAB_OOP_102
 
-
 Create a Python class called `BankAccount` that simulates a simple bank account. The class should have the following functionalities:
 
 1. It should have a constructor that accepts the `account_holder` name and initial balance (`initial_balance`), setting the balance to zero if the initial balance is not provided.
@@ -10,7 +9,8 @@ Create a Python class called `BankAccount` that simulates a simple bank account.
 5. A method called `get_account_holder` that returns the name of the account holder.
 
 **NOTE:**
-- Do validation, and other OOP principles as needed. 
+
+- Do validation, and other OOP principles as needed.
 - arrange your code in at least 2 files.
 
----------
+---
